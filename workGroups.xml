@@ -7,6 +7,10 @@
       <title>Sentences Commentaries</title>
       <description>A Work Group for all commentaries on the Sentences of Peter Lombard</description>
     </workGroup>
+    <workGroup id="summatheologiae">
+      <title>Summa Theologiae Commentaries</title>
+      <description>A Work Group for the Summa theologiae of Thomas Aquinas and the commentaries on it</description>
+    </workGroup>
     <workGroup id="deanima">
       <title>De Anima Commentaries</title>
       <description>A Work Group for all commentaries on Aristotle's De Anima</description>
