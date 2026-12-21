@@ -28597,7 +28597,7 @@ sctar:gd-p2c25q2-Dd1e316 sctap:incipit "Dicenti sacras iussiones" .
 sctar:gd-p2c25q2-Dd1e334 sctap:incipit "Priuilegia ecclesiarum sanctorum" .
 sctar:gd-p2c25q2-Dd1e353 sctap:incipit "Si quis dogmata" .
 sctar:gd-p2c25q2-Dd1e368 sctap:incipit "Decessorum statuta sicut" .
-sctar:gd-p2c25q2-Dd1e395 sctap:incipit "Quaecumque inquiunt a"
+sctar:gd-p2c25q2-Dd1e395 sctap:incipit "Quaecumque inquiunt a" .
 sctar:gd-p2c25q2-Dd1e121 sctap:incipit "Priuilegia ecclesiarum et" .
 sctar:gd-p2c25q2-Dd1e393 sctap:incipit "Posteaquam ecclesiae iura" .
 sctar:gd-p2c25q2-Dd1e411 sctap:incipit "Sic decet fidem" .
